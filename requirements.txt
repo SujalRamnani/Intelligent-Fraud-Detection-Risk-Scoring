@@ -11,3 +11,4 @@ fastapi==0.165.0
 uvicorn==0.55.0
 joblib==1.6.0
 shap==0.54.1
+requests
