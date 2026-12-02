@@ -167,11 +167,14 @@ GitHub: https://github.com/SujalRamnani
 
 ## Dashboard Screenshots
 
+### Main Dashboard
+![Main Dashboard](docs/Dashboard.png)
+
 ### Transaction Risk Distribution
-![Risk Distribution](docs/screenshots/risk_distribution.png)
+![Risk Distribution](docs/risk_distribution.png)
 
 ### Fraud vs Genuine Predictions
-![Prediction Distribution](docs/screenshots/prediction_distribution.png)
+![Prediction Distribution](docs/prediction_distribution.png)
 
 ### Model Comparison Visualization
 
