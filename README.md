@@ -163,3 +163,12 @@ http://127.0.0.1:8000/docs
 **Sujal Ramnani**
 
 GitHub: https://github.com/SujalRamnani
+
+
+## Dashboard Screenshots
+
+### Transaction Risk Distribution
+![Risk Distribution](docs/screenshots/risk_distribution.png)
+
+### Fraud vs Genuine Predictions
+![Prediction Distribution](docs/screenshots/prediction_distribution.png)
