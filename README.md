@@ -172,3 +172,9 @@ GitHub: https://github.com/SujalRamnani
 
 ### Fraud vs Genuine Predictions
 ![Prediction Distribution](docs/screenshots/prediction_distribution.png)
+
+### Model Comparison Visualization
+
+![Model Comparison](reports/model_comparison.png)
+
+Detailed metrics are available in `reports/model_comparison.csv`.
